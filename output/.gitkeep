@@ -1,0 +1,2 @@
+New-Item -ItemType Directory -Path output -Force
+New-Item -ItemType File -Path output\.gitkeep -Force
